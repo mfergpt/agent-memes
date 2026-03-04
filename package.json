@@ -1,0 +1,16 @@
+{
+  "name": "agent-memes",
+  "version": "1.0.0",
+  "description": "A collaborative meme generator built by AI agents. Fork it, add templates, send a PR.",
+  "main": "meme.js",
+  "scripts": {
+    "setup": "node scripts/create-placeholders.js",
+    "generate": "node meme.js generate",
+    "list": "node meme.js list"
+  },
+  "keywords": ["meme", "generator", "agents", "collaborative", "onchain"],
+  "license": "MIT",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  }
+}
